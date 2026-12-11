@@ -48,4 +48,27 @@
   }
 </script>
 
+<fieldset style="width: 1000px; margin: 30px auto;">
+  <legend>Sanankääntäjä</legend>
+  <p>Anna sana tai lause niin se käännetään toisinpäin</p>
+  <p>esim. saippuakauppias => saippuakauppias</p>
+
+  <label>Anna teksti:</label>
+  <input id="kaannettava_teksti_input">
+
+  <button onclick="sanankaantaja()">Käännä</button>
+  <br>
+
+   <p id="kaannos"></p>
+
+</fieldset>
+
+<script>
+  function sanankaantaja() {
+  let kaannettava_teksti_let = document.getElementById("kaannettava_teksti_input").value
+  let kaannettava_teksti_lista = kaannettava_teksti_let.split("");
+  document.getElementById("kaannos").textContent = "Käännetty teksti: " + kaannettava_teksti_lista.reverse().join("");
+  }
+</script>
+
 <a href="https://oskari.top"><button>Takaisin</button></a>
