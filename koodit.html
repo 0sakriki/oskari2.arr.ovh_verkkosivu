@@ -53,7 +53,7 @@
   <p>Anna sana tai lause niin se käännetään toisinpäin</p>
   <p>esim. saippuakauppias => saippuakauppias</p>
 
-  <label>Anna teksti:</label>
+  <label>Anna käännettävä teksti:</label>
   <input id="kaannettava_teksti_input">
 
   <button onclick="sanankaantaja()">Käännä</button>
@@ -70,5 +70,38 @@
   document.getElementById("kaannos").textContent = "Käännetty teksti: " + kaannettava_teksti_lista.reverse().join("");
   }
 </script>
+
+<!--
+  <fieldset style="width: 1000px; margin: 30px auto;">
+  <legend>Sananmuotojenlaskija</legend>
+  <p>Anna teksti ja koodi kirjoittaa jokaisen sanan mikä antamistasi kirjaimista muodostuu</p>
+  <p>esim. moi => moi, mio, imo ...</p>
+
+  <label>Anna teksti:</label>
+  <input id="muotoiltava_teksti_input">
+
+  <button onclick="tekstinmuotoiija()">Käännä</button>
+  <br>
+
+   <p id="muotoillus"></p>
+
+</fieldset>
+
+<script>
+  function tekstinmuotoiija() {
+  let muotoitava_teksti_let = document.getElementById("muotoiltava_teksti_input").value
+  let muotoiltava_teksti_lista = muotoiltava_teksti_let.split("");
+  
+  let vastaus = [];
+   muotoiltava_teksti_lista.forEach(kirjain => {
+   muotoiltava_teksti_lista.forEach(kirjain => {
+    vastaus = vastaus + kirjain;
+   }); 
+   }); 
+
+  document.getElementById("kaannos").textContent = "Käännetty teksti: " + kaannettava_teksti_lista.reverse().join("");
+  }
+</script>
+-->
 
 <a href="https://oskari.top"><button>Takaisin</button></a>
